@@ -1,0 +1,188 @@
+:root {
+  --white: #f6f6f4;
+  --black: #000000;
+  --sky: #a9d9d7;
+  --purple: #8184d2;
+  --dpurple: #8e6fbd;
+  --gray: #585858;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 95vh;
+  width: 95vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+#container {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  padding: 35px;
+  grid-template-columns: 8% 32% 20% 20% 20%;
+  grid-template-rows: repeat(4, 25%);
+  gap: 15px;
+  grid-template-areas:
+    "nav profile portfolio portfolio portfolio"
+    "nav profile media media project-awards"
+    "nav profile media media project-awards"
+    "nav profile clint gd-awards gd-awards";
+}
+
+section,
+nav {
+  position: relative;
+  border-radius: 15px;
+}
+
+#nav {
+  grid-area: nav;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--black);
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 16px;
+}
+
+#profile {
+  grid-area: profile;
+  background-color: var(--purple);
+  color: var(--black);
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#profile .abm {
+  position: relative;
+  top: 20px;
+}
+
+#profile img {
+  position: absolute;
+  top: 150px;
+  right: 20px;
+  width: 350px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+#profile .text-section {
+  margin-bottom: 50px;
+}
+
+#portfolio {
+  grid-area: portfolio;
+  color: var(--black);
+  font-size: 4rem;
+  font-weight: 900;
+  letter-spacing: 20px;
+}
+
+#media {
+  grid-area: media;
+  background-color: var(--gray);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url(https://i.pinimg.com/736x/dc/2f/fd/dc2ffdf78869706068db639e63dd5a2e.jpg);
+  background-position: center;
+}
+
+#media i {
+  background-color: #cff2cd53;
+  border-radius: 50%;
+  padding: 50px;
+  font-size: 4rem;
+  color: var(--white);
+}
+
+#project-awards {
+  grid-area: project-awards;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#project-awards #projects {
+  padding: 15px;
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 900;
+  background-color: var(--sky);
+  height: 50%;
+  width: 100%;
+
+}
+
+#project-awards #awards {
+  padding: 15px;
+  position: relative;
+  font-size: 3rem;
+  text-align: center;
+  font-weight: 900;
+  background-color: var(--purple);
+  height: 50%;
+  width: 100%;
+}
+
+#clint {
+  grid-area: clint;
+  background-color: var(--white);
+  color: var(--black);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+#gd-awards {
+  grid-area: gd-awards;
+  background-color: var(--dpurple);
+  display: flex;
+  align-items: center;
+  color: var(--white);
+}
+
+#gd-awards img {
+  border-radius: 15px;
+  max-height: 100%;
+  width: 300px;
+  object-fit: cover;
+}
+
+#gd-awards .gd-text-area {
+  font-size: 3rem;
+}
+
+.arrow-box {
+  border-top: 5px solid currentColor;
+  border-right: 5px solid currentColor;
+  height: 15px;
+  width: 15px;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
